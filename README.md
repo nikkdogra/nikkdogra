@@ -11,8 +11,8 @@
 
 - 💼 Software Engineer at **LegitBytes IT Services LLP**
 - ⚙️ I build full-stack web applications using **React, Node.js, TypeScript**
-- 💻 Experienced in building and delivering end-to-end enterprise web applications
-- 🎯 Currently growing in **system design, scalable backend systems, and AI integration**
+- 💻 End-to-end ownership of enterprise web applications from design to production
+- 🎯 Currently growing in **scalable backend systems, and AI integration**
 
 ---
 
@@ -29,21 +29,19 @@
 ### Software Engineer | LegitBytes IT Services LLP  
 📅 March 2024 – Present
 
-- 🚀 Delivered **end-to-end features across frontend and backend** using React, Node.js, and PostgreSQL
-- ⚙️ Built and maintained **production-grade enterprise web applications** supporting real business workflows
-- 🧩 Developed complex backend logic and business rule engines
-- 🔄 Owned features from **requirement analysis → development → testing → deployment → production support**
-- 📈 Improved system reliability and maintainability through refactoring and architectural improvements
+- 🚀 Delivered **end-to-end features across frontend and backend** using React, Node.js, and PostgreSQL  
+- ⚙️ Built and maintained **production-grade enterprise web applications** supporting real business workflows  
+- 🧩 Developed complex backend logic and business rule engines   
+- 🔄 Owned features from **requirement analysis → development → testing → deployment → production support**  
+- 📈 Improved system reliability, performance, and maintainability through continuous enhancements and refactoring  
 
 ---
 
 ## 🎯 Currently Focused On
 
-- System Design & scalable architectures  
-- Backend engineering with Node.js & PostgreSQL  
-- Designing clean APIs and service structures  
-- Cloud & deployment workflows 
-- Writing production-ready, maintainable code  
+- Exploring AI integration in full-stack applications  
+- System Design & scalable backend architectures  
+- Cloud deployment & containerized applications  
 
 ---
 
@@ -56,4 +54,18 @@
 <a href="mailto:nikhildogra5769@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
 </a>
+</p>
+
+---
+
+## ⚡ Open To
+
+- Full Stack Engineering opportunities  
+- Backend focused roles  
+- AI-integrated product engineering  
+
+---
+
+<p align="center">
+ <b>Building scalable systems, integrating AI into applications, and shipping real-world impact.</b>
 </p>
