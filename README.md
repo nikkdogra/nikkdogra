@@ -51,7 +51,7 @@
 <a href="https://www.linkedin.com/in/nikhil-dogra-55ab7b2a7/" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
 </a>
-<a href="mailto:nikhildogra5769@gmail.com">
+<a href="mailto:nikhildogra.dev@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
 </a>
 </p>
